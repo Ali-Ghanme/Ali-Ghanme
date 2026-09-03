@@ -166,14 +166,6 @@
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ali-Ghanme&theme=react-dark&hide_border=true&color=F7931E&line=F7931E&point=FFFFFF" alt="Activity Graph" width="95%" />
-</div>
-
----
-
 ## 👁️ Profile Views
 
 <div align="center">
