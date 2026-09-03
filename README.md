@@ -163,19 +163,6 @@
   </tr>
 </table>
 
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Ali-Ghanme&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ali-Ghanme&theme=radical&hide_border=true" alt="GitHub Streak" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Ali-Ghanme&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="48%" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ali-Ghanme&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" width="48%" />
-</p>
 
 ---
 
